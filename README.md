@@ -1,4 +1,8 @@
-## Hi there 👋
+## About this profile:
+Hi, I’m A-S, Técnico/a 3 at INECO. I work on projects related to any type of scripting: from automation, to API interactions, to web development, to geospatial data computing and visualization, to AI (LLM, unsupervised models, supervised models, neural networks, CNN, etc.), to computer vision, to data processing, filtering, scaling, to AI metrics calculation.
+⚠️ Disclaimer: As per INECO’s job agreement conditions, any code or content developed under this account is the intellectual property of INECO.
+
+
 
 <!--
 **a-schez/a-schez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
